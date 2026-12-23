@@ -1,8 +1,7 @@
 # Written by scripts/brew.sh in https://github.com/happytoolin/agentlog
 class Agentlog < Formula
-  desc "Back up AI coding agent sessions and let your agents search them"
+  desc "Permanent archive and lossless context for AI coding agent sessions"
   homepage "https://github.com/happytoolin/agentlog"
-  version "0.1.0-alpha.13"
   license "MIT"
 
   on_macos do
