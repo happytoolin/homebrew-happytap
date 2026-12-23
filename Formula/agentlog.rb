@@ -7,23 +7,23 @@ class Agentlog < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.1/agentlog-v0.0.1-darwin-arm64.tar.gz"
-      sha256 "99b8a7ae21401e3e8185e69a71f24db456b050b9e860fed79fc557df5ca7f849"
+      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.3/agentlog-v0.0.3-darwin-arm64.tar.gz"
+      sha256 "d7c7a80f9b62a6dcc3a29020407fc543f00904cb63c455089f28483350b25e40"
     end
     on_intel do
-      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.1/agentlog-v0.0.1-darwin-amd64.tar.gz"
-      sha256 "9058217dec65880dc7649b3ddeaf6e48ad2abd3f61ed6ac617c602dcd4e8f12d"
+      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.3/agentlog-v0.0.3-darwin-amd64.tar.gz"
+      sha256 "94b745deae98b9583da1e5ec847f188462566df189f1986e2be4201612ca4c76"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.1/agentlog-v0.0.1-linux-arm64.tar.gz"
-      sha256 "50a1d6a9a5cf95937cc0250b3ac8545ee19edb746afccb5722867de5f22e41a5"
+      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.3/agentlog-v0.0.3-linux-arm64.tar.gz"
+      sha256 "63f69754e23fe0e5fcb76ef990947ef4634969c3d7a9c5995c4bb3f6cb646743"
     end
     on_intel do
-      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.1/agentlog-v0.0.1-linux-amd64.tar.gz"
-      sha256 "964d00ba2804f93c7c37c57e9e7e0ff327ac150e0f1852f28cc65a087eb31d06"
+      url "https://github.com/happytoolin/agentlog/releases/download/v0.0.3/agentlog-v0.0.3-linux-amd64.tar.gz"
+      sha256 "b893c594bb2eebdd25a86ed39129a848b9b36097c96cdc20ce512c3d5eb15bcb"
     end
   end
 
