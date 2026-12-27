@@ -1,9 +1,12 @@
 # Written by scripts/brew.sh in https://github.com/happytoolin/plugboard
 cask "plugboard" do
-  version "0.1.0-alpha.1"
-  sha256 "cab4c9563279afdff12091649fdc528b0d656e54a92e0a8707c51394316ac597"
+  arch arm: "apple-silicon", intel: "intel"
 
-  url "https://github.com/happytoolin/plugboard/releases/download/v#{version}/Plugboard-#{version}.zip"
+  version "0.0.2"
+  sha256 arm:   "5109f4f920fb82a9d8a5860a6a5e0a19ad1eca50ba97678ab1298222ceeabb52",
+         intel: "ae6ac64fb70dacc144d54ec37d54eb9e76c2eb10ed7231369e5d57bb2e006071"
+
+  url "https://github.com/happytoolin/plugboard/releases/download/v#{version}/Plugboard-#{version}-#{arch}.dmg"
   name "Plugboard"
   desc "One home for all your MCP servers"
   homepage "https://github.com/happytoolin/plugboard"
